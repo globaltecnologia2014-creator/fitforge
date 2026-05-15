@@ -1,2 +1,0 @@
-# fitforge
-app para academias
